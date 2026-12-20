@@ -1,0 +1,12 @@
+{
+  "comparison": "Classification head: LoRA minus Full on Urdu test",
+  "macro_f1_difference": -0.00032509586096540755,
+  "bootstrap_95_percent_CI": [
+    -0.08440776147344375,
+    0.07904036309838457
+  ],
+  "paired_exact_p_value": 0.8221442424521863,
+  "only_lora_correct": 38,
+  "only_full_correct": 41,
+  "bootstrap_repetitions": 1000
+}

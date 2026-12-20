@@ -1,0 +1,7 @@
+Method,Urdu accuracy (%),Urdu macro-F1,English macro-F1,Invalid Urdu predictions
+Zero-shot generation,30.39,0.1827,0.5951,5
+Seven-shot generation,18.14,0.2248,0.5463,126
+Generative LoRA,63.24,0.6015,0.8738,0
+Generative full,53.43,0.4864,0.7244,0
+Classification LoRA,51.47,0.5138,0.6509,0
+Classification full,52.94,0.5141,0.1295,0

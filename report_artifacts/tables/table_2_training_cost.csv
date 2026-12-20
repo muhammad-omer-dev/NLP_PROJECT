@@ -1,0 +1,5 @@
+Method,Trainable parameters,Peak GPU allocated (GiB),Training time (minutes),Best epoch
+Generative LoRA,4.40M,2.11,26.21,3
+Generative full,494.03M,9.27,16.67,3
+Classification LoRA,4.41M,1.07,31.64,5
+Classification full,494.04M,9.23,13.60,2

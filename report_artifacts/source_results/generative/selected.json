@@ -1,0 +1,10 @@
+{
+  "lora": {
+    "learning_rate": 0.0005,
+    "seed": 123
+  },
+  "full": {
+    "learning_rate": 2e-05,
+    "seed": 456
+  }
+}

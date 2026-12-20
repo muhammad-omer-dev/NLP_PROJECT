@@ -1,0 +1,5 @@
+head,method,language,split,accuracy,macro_f1,invalid
+classification,lora,ur,test,0.5147058823529411,0.5138154781099546,0
+classification,lora,en,test,0.6519607843137255,0.650925943833747,0
+classification,full,ur,test,0.5294117647058824,0.5141405739709201,0
+classification,full,en,test,0.16176470588235295,0.12950310559006212,0

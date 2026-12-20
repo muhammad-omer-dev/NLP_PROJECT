@@ -1,0 +1,42 @@
+[
+  {
+    "method": "lora",
+    "english_before_macro_f1": 0.8190926525400168,
+    "english_after_macro_f1": 0.8321680369475837,
+    "english_change_macro_f1_after_minus_before": 0.013075384407566837,
+    "english_before_accuracy": 0.8529411764705882,
+    "english_after_accuracy": 0.8284313725490197,
+    "english_change_accuracy_after_minus_before": -0.02450980392156854,
+    "urdu_after_macro_f1": 0.557374070701145,
+    "urdu_after_accuracy": 0.5784313725490197,
+    "task_specific_interpretation": "English classification improved after Urdu training",
+    "only_before_correct": 23,
+    "only_after_correct": 18,
+    "paired_exact_p_value": 0.5327092552361137,
+    "delta_macro_f1_bootstrap_95_CI": [
+      -0.05528941520848018,
+      0.08188164728935934
+    ],
+    "bootstrap_samples": 1000
+  },
+  {
+    "method": "full",
+    "english_before_macro_f1": 0.8592466800469117,
+    "english_after_macro_f1": 0.8094408856277793,
+    "english_change_macro_f1_after_minus_before": -0.049805794419132465,
+    "english_before_accuracy": 0.8676470588235294,
+    "english_after_accuracy": 0.8235294117647058,
+    "english_change_accuracy_after_minus_before": -0.044117647058823595,
+    "urdu_after_macro_f1": 0.500981958062446,
+    "urdu_after_accuracy": 0.5490196078431373,
+    "task_specific_interpretation": "English classification declined after Urdu training",
+    "only_before_correct": 15,
+    "only_after_correct": 6,
+    "paired_exact_p_value": 0.0783538818359375,
+    "delta_macro_f1_bootstrap_95_CI": [
+      -0.09794118530653342,
+      -0.0016276489205511117
+    ],
+    "bootstrap_samples": 1000
+  }
+]
